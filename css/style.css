@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #b0c3c5;
+    font: 18px/1.4 Verdana, sans-serif;
+}
+
+.loader-video{
+    max-width: 1400px;
+    margin: 100px auto;
+    box-shadow: 0 0 10px 5px rgba(61, 71, 73, 0.3);
+    background: #fff;
+    padding: 32px;
+    display: grid;
+    gap: 16px;
+}
+
+.icon{
+    background: rgb(182, 182, 182);
+    padding: 32px;
+    text-align: center;
+}
+
+.icon img{
+    width: 100px;
+    border: 5px solid black;
+    border-radius: 100%;
+    animation: rotate_img 2s linear infinite;
+}
+
+@keyframes rotate_img {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.btn{
+    background-color: rgb(61, 177, 212);
+    cursor: pointer;
+    padding: 16px;
+    text-transform: uppercase;
+    border: none;
+    color: white;
+    display: block;
+    width: 100%;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.btn:hover{
+    background-color: rgb(48, 156, 189);
+}
+
+.btn:active {
+    background-color: rgb(30, 88, 105);
+}
+
+@media (min-width: 600px){
+    .loader-video{
+        grid-template-columns: 2fr 4fr minmax(150px, 1fr);
+    }
+}
+
+.progress{
+    border: 1px solid rgb(0, 89, 255);
+}
+
+.progress div{
+    display: inline-block;
+    padding: 10px;
+}
+
+.progress .upload{
+    width: 40%;
+    background: rgb(177, 204, 207);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.content p{
+    color: gray;
+    font-size: 14px;
+}
+
+/* .loading-bar .remaining-time{
+    font-size: 1.5em;
+    color: gray;
+    text-align: right;
+} */
